@@ -1,0 +1,27 @@
+{
+  "id": "demo_science",
+  "name": "Demo Science",
+  "status": "active",
+  "language": "en-us",
+  "voice": {
+    "engine": "mock",
+    "voice": "mock",
+    "speed": 1
+  },
+  "palette": {
+    "bg": "#223349",
+    "fg": "#F2F5FA",
+    "accent": "#80D8CB",
+    "accent2": "#6A9FF4"
+  },
+  "subtitles": {
+    "font": "sans-serif",
+    "size": 84,
+    "primary": "#FFFFFF",
+    "outline": "#000000",
+    "position": "bottom"
+  },
+  "compliance": [
+    "Check factual claims before release."
+  ]
+}

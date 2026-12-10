@@ -1,0 +1,21 @@
+{
+  "id": "floating_ice",
+  "title": "Why ice floats",
+  "voice": "mock",
+  "speed": 1,
+  "lines": [
+    {
+      "id": "line-1",
+      "text": "Ice floats.",
+      "pause_after": 0.14
+    },
+    {
+      "id": "line-2",
+      "text": "It takes up more space than liquid water of the same mass.",
+      "pause_after": 0.08
+    }
+  ],
+  "sources": [
+    "Original script based on the density of solid and liquid water."
+  ]
+}

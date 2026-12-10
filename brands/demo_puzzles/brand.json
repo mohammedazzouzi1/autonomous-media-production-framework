@@ -1,0 +1,27 @@
+{
+  "id": "demo_puzzles",
+  "name": "Demo Puzzles",
+  "status": "active",
+  "language": "en-us",
+  "voice": {
+    "engine": "mock",
+    "voice": "mock",
+    "speed": 1
+  },
+  "palette": {
+    "bg": "#38294C",
+    "fg": "#FFF6EC",
+    "accent": "#FFCF75",
+    "accent2": "#E887A8"
+  },
+  "subtitles": {
+    "font": "sans-serif",
+    "size": 84,
+    "primary": "#FFFFFF",
+    "outline": "#000000",
+    "position": "bottom"
+  },
+  "compliance": [
+    "Provide the answer within the episode."
+  ]
+}

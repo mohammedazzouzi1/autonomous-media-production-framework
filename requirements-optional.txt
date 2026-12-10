@@ -1,0 +1,4 @@
+# Local model adapter and optional right-to-left text shaping.
+kokoro-onnx
+arabic-reshaper
+python-bidi

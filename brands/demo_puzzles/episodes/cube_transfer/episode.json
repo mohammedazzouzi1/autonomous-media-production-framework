@@ -1,0 +1,19 @@
+{
+  "id": "cube_transfer",
+  "title": "The cube transfer",
+  "voice": "mock",
+  "speed": 1,
+  "lines": [
+    {
+      "id": "line-1",
+      "text": "Four cubes per cup. Move one across. How many now?",
+      "pause_after": 0.2
+    },
+    {
+      "id": "line-2",
+      "text": "Three here. Five there.",
+      "pause_after": 0.08
+    }
+  ],
+  "sources": []
+}
